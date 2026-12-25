@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,user-scalable=no">
+<title>CRAFT-ONLINE</title>
+<link href="https://fonts.googleapis.com/css2?family=Nunito:wght@600;800&family=Silkscreen:wght@700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<main id="menu" class="screen">
+  <h1>CRAFT-ONLINE</h1>
+  <section class="panel">
+    <input id="name" maxlength="14" placeholder="Your player name">
+    <button id="create">Create lobby</button>
+    <input id="code" maxlength="5" placeholder="Room code">
+    <button id="join" class="stone">Join lobby</button>
+    <p id="error" role="alert"></p>
+  </section>
+</main>
+<main id="lobby" class="screen hidden">
+  <section class="panel">
+    <h2>Room <span id="roomCode"></span></h2>
+    <p>Share this code with up to 7 friends.</p>
+    <ul id="list"></ul>
+    <button id="start">Start race</button>
+    <button class="leave stone">Leave lobby</button>
+  </section>
+</main>
+<div id="hud" class="hidden">
+  <div id="info"></div>
+  <button class="leave stone">Leave</button>
+  <div id="banner"></div>
+  <button id="again" class="hidden">Race again</button>
+  <div id="stick"><i></i></div>
+  <button id="hit">Hit</button>
+  <button id="jump">Jump</button>
+</div>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
+<script src="https://cdn.socket.io/4.7.5/socket.io.min.js"></script>
+<script src="game.js"></script>
+</body>
+</html>
